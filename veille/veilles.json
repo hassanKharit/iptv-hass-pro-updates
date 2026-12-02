@@ -12,6 +12,18 @@
     "pageSource": "https://mixkit.co/free-stock-video/wood-burning-in-a-fireplace-1242/"
   },
   {
+    "id": "pluie-vitre",
+    "titre": "Pluie sur la vitre",
+    "categorie": "PLUIE_CASCADE",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/pluie-vitre.mp4",
+    "tailleMo": 12,
+    "duree": "61s",
+    "auteur": "Jose Gabriel Ortega Castro (Pexels)",
+    "source": "Pexels",
+    "licence": "Pexels License",
+    "pageSource": "https://www.pexels.com/video/raindrops-on-a-glass-window-5517022/"
+  },
+  {
     "id": "ocean-vagues",
     "titre": "Vagues sur la côte",
     "categorie": "AUTRE",
@@ -22,6 +34,18 @@
     "source": "Mixkit",
     "licence": "Mixkit Stock Video Free License",
     "pageSource": "https://mixkit.co/free-stock-video/ocean-waves-bursting-on-the-shore-of-the-coast-4078/"
+  },
+  {
+    "id": "nuit-etoilee",
+    "titre": "Nuit étoilée",
+    "categorie": "AUTRE",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/nuit-etoilee.mp4",
+    "tailleMo": 5,
+    "duree": "14s",
+    "auteur": "Lance Alyas (Pexels)",
+    "source": "Pexels",
+    "licence": "Pexels License",
+    "pageSource": "https://www.pexels.com/video/starry-sky-14369240/"
   },
   {
     "id": "foret",
@@ -58,5 +82,17 @@
     "source": "Mixkit",
     "licence": "Mixkit Stock Video Free License",
     "pageSource": "https://mixkit.co/free-stock-video/clouds-moving-in-a-blue-sky-3129/"
+  },
+  {
+    "id": "aquarium",
+    "titre": "Aquarium",
+    "categorie": "AQUARIUM",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/aquarium.mp4",
+    "tailleMo": 7,
+    "duree": "18s",
+    "auteur": "Towfiqu barbhuiya (Pexels)",
+    "source": "Pexels",
+    "licence": "Pexels License",
+    "pageSource": "https://www.pexels.com/video/vibrant-tropical-fish-in-colorful-coral-reef-aquarium-40145498/"
   }
 ]
