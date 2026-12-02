@@ -1,0 +1,62 @@
+[
+  {
+    "id": "feu-cheminee",
+    "titre": "Feu de cheminée",
+    "categorie": "FEU_CHEMINEE",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/feu-cheminee.mp4",
+    "tailleMo": 7,
+    "duree": "9s",
+    "auteur": "kovalrk (Mixkit)",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Video Free License",
+    "pageSource": "https://mixkit.co/free-stock-video/wood-burning-in-a-fireplace-1242/"
+  },
+  {
+    "id": "ocean-vagues",
+    "titre": "Vagues sur la côte",
+    "categorie": "AUTRE",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/ocean-vagues.mp4",
+    "tailleMo": 32,
+    "duree": "40s",
+    "auteur": "Mixkit",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Video Free License",
+    "pageSource": "https://mixkit.co/free-stock-video/ocean-waves-bursting-on-the-shore-of-the-coast-4078/"
+  },
+  {
+    "id": "foret",
+    "titre": "Forêt vue du ciel",
+    "categorie": "AUTRE",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/foret.mp4",
+    "tailleMo": 34,
+    "duree": "21s",
+    "auteur": "Mixkit",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Video Free License",
+    "pageSource": "https://mixkit.co/free-stock-video/forest-aerial-view-121/"
+  },
+  {
+    "id": "ville-nuit",
+    "titre": "Ville de nuit",
+    "categorie": "AUTRE",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/ville-nuit.mp4",
+    "tailleMo": 34,
+    "duree": "40s",
+    "auteur": "Mixkit",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Video Free License",
+    "pageSource": "https://mixkit.co/free-stock-video/side-by-side-aerial-view-of-a-city-at-night-49846/"
+  },
+  {
+    "id": "nuages",
+    "titre": "Nuages dans le ciel bleu",
+    "categorie": "AUTRE",
+    "url": "https://github.com/hassanKharit/iptv-hass-pro-updates/releases/download/veilles/nuages.mp4",
+    "tailleMo": 4,
+    "duree": "12s",
+    "auteur": "Mixkit",
+    "source": "Mixkit",
+    "licence": "Mixkit Stock Video Free License",
+    "pageSource": "https://mixkit.co/free-stock-video/clouds-moving-in-a-blue-sky-3129/"
+  }
+]
